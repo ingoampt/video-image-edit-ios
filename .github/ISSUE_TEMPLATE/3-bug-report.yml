@@ -1,0 +1,24 @@
+name: "Bug Report"
+description: "Report an issue, crash, or unexpected behavior in Video Image Edit"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      placeholder: "Describe what went wrong and what you expected instead."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      placeholder: "1. Open app\n2. Tap ...\n3. See error"
+  - type: input
+    id: env
+    attributes:
+      label: "Device & iOS version"
+      placeholder: "e.g., iPhone 15, iOS 18.2"
+    validations:
+      required: true

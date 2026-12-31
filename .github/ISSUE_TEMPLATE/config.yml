@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download Video Image Edit on the Apple App Store
+    url: https://apps.apple.com/app/apple-store/id6499462270?pt=126592959&ct=github_video-image-edit-ios&mt=8
+    about: Try the latest release on iPhone or iPad first!
+  - name: Ask a Question or Join Community Discussions
+    url: https://github.com/ingoampt/video-image-edit-ios/discussions
+    about: Share general thoughts, workflows, or questions with other users.

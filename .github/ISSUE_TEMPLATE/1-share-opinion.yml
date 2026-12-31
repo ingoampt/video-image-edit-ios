@@ -1,0 +1,37 @@
+name: "Share Your Opinion / App Review"
+description: "Tried Video Image Edit? Tell us honestly what you liked, what felt confusing, or what would make it 5/5!"
+title: "[Opinion] "
+labels: ["feedback", "opinion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for trying **Video Image Edit**! Honest feedback from real users directly decides what we improve next."
+  - type: dropdown
+    id: rating
+    attributes:
+      label: "Overall impression so far"
+      options:
+        - "5/5 — Loved it"
+        - "4/5 — Very useful, small polish needed"
+        - "3/5 — Good idea, needs improvements"
+        - "2/5 — Confusing or missing something key"
+        - "1/5 — Didn't work for me"
+    validations:
+      required: true
+  - type: textarea
+    id: liked
+    attributes:
+      label: "What worked well for you?"
+      placeholder: "Which feature or screen stood out?"
+  - type: textarea
+    id: improve
+    attributes:
+      label: "What was confusing, missing, or could be better?"
+      placeholder: "Be brutally honest — this helps us fix the exact friction!"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Device & iOS version (optional)"
+      placeholder: "e.g., iPhone 16 Pro, iOS 18.x"
