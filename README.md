@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <code>iOS 16.1+</code> &middot; <code>Photo & Video</code> &middot; <code>Version 4</code> &middot; <code>Free</code> &middot; Built by <a href="https://ingoampt.com">INGOAMPT</a> (Vienna, Austria)
+  <code>iOS 16.1+</code> &middot; <code>Photo & Video</code> &middot; <code>Version 4</code> &middot; Built by <a href="https://ingoampt.com">INGOAMPT</a> (Vienna, Austria)
 </p>
 
 ---
